@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="United HVAC LLC in Orlando, Florida. Rated 5.0 from 93 Google reviews. Call or text 407-484-5013.">
+<link rel="icon" href="data:,">
+<title>United HVAC LLC — Orlando, FL | 407-484-5013</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+ --paper:#fff9f0; --paper2:#fff2df; --ink:#073b3a; --ink80:rgba(7,59,58,.8); --ink60:rgba(7,59,58,.62);
+ --teal:#0a4f4a; --teal2:#0e6b62; --tang:#f2762e; --tang-d:#c95512; --sun:#ffb340; --line:rgba(7,59,58,.16);
+ --card:#fffdf8; --radius:22px; --shadow:0 24px 60px rgba(7,59,58,.14),0 4px 14px rgba(7,59,58,.08);
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3,.display{font-family:Archivo,system-ui,sans-serif;line-height:.98;letter-spacing:-.02em;margin:0}
+a{color:inherit} button,input,textarea{font:inherit} button{cursor:pointer}
+:focus-visible{outline:3px solid var(--tang);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+svg.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* concept bar */
+.concept{background:var(--ink);color:#fff7ea;font-size:.86rem}
+.concept .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:9px 0}
+.concept p{margin:0;color:rgba(255,247,234,.88)}
+.concept button{background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:999px;width:36px;height:36px;font-size:1.05rem;flex:none}
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(255,249,240,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;min-height:44px}
+.mark{width:44px;height:44px;border-radius:50%;background:var(--teal);color:var(--sun);display:grid;place-items:center;position:relative;overflow:hidden}
+.mark::after{content:"";position:absolute;inset:auto -6px -16px;height:24px;border-radius:50%;background:var(--tang)}
+.mark svg{position:relative;z-index:1}
+.brand b{font-family:Archivo,system-ui,sans-serif;font-size:1.02rem;display:block;line-height:1.05}
+.brand span{font-size:.8rem;color:var(--ink60);font-weight:600}
+.head-actions{display:flex;align-items:center;gap:10px}
+.head-phone{font-weight:800;text-decoration:none;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:13px 22px;border-radius:999px;border:2px solid var(--ink);font-weight:800;text-decoration:none;transition:transform .18s,background .18s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--tang);border-color:var(--tang);color:#fff;box-shadow:0 12px 26px rgba(242,118,46,.32)}
+.btn-primary:hover{background:var(--tang-d)}
+.btn-ghost{background:transparent;color:var(--ink)}
+.btn-teal{background:var(--teal);border-color:var(--teal);color:#fff}
+.head .btn{min-height:44px;padding:9px 18px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#fff9f0 0%,#ffeeda 72%,#ffe3c2 100%)}
+.hero::before{content:"";position:absolute;width:640px;height:640px;border-radius:50%;right:-220px;top:-300px;background:radial-gradient(circle,#ffd98a 0 34%,rgba(255,179,64,.55) 35% 52%,rgba(242,118,46,.16) 53% 68%,transparent 69%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:48px;padding:64px 0 72px;align-items:center}
+.name-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-bottom:18px}
+.name-row .biz{font-family:Archivo,system-ui,sans-serif;font-weight:900;font-size:1.05rem;letter-spacing:.01em}
+.rating{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-weight:800;font-size:.92rem;box-shadow:0 6px 18px rgba(7,59,58,.08)}
+.stars{color:var(--tang);letter-spacing:1px}
+.rating small{color:var(--ink60);font-weight:600}
+h1{font-size:clamp(3rem,7.2vw,5.6rem);font-weight:900}
+h1 .heat{color:var(--tang);position:relative;white-space:nowrap}
+h1 .cool{color:var(--teal2)}
+.lede{font-size:1.16rem;color:var(--ink80);max-width:34rem;margin:22px 0 8px}
+.hero-meta{font-weight:700;margin:0 0 26px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.copy-num{background:none;border:0;color:var(--teal);font-weight:800;text-decoration:underline;text-underline-offset:4px;min-height:44px;padding:8px 4px}
+.hero-note{color:var(--ink60);font-size:.92rem;margin-top:14px}
+/* sun dial card / photo placeholder */
+.sun-card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);padding:22px;position:relative}
+.photo-ph{border-radius:20px;min-height:250px;background:linear-gradient(160deg,#0e6b62,#073b3a 68%);color:#ffeeda;display:grid;place-items:center;text-align:center;padding:28px;position:relative;overflow:hidden}
+.photo-ph::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,#ffcf7d 0 38%,rgba(242,118,46,.75) 39% 58%,transparent 59%);top:-110px;right:-70px}
+.photo-ph div{position:relative}
+.photo-ph b{font-family:Archivo,system-ui,sans-serif;font-size:1.25rem;display:block}
+.photo-ph span{color:rgba(255,238,218,.8);font-size:.92rem}
+.dial{margin-top:20px}
+.dial-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.dial-head b{font-family:Archivo,system-ui,sans-serif}
+.dial-temp{font-family:Archivo,system-ui,sans-serif;font-weight:900;font-size:2rem;color:var(--tang-d)}
+.dial input[type=range]{width:100%;accent-color:var(--tang);height:44px;margin:2px 0}
+.dial p{margin:0;color:var(--ink80);font-size:.95rem;min-height:1.5em}
+/* trust strip */
+.trust{background:var(--ink);color:#fff7ea}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust div{padding:22px 18px;border-left:1px solid rgba(255,247,234,.16)}
+.trust div:first-child{border-left:0;padding-left:0}
+.trust b{font-family:Archivo,system-ui,sans-serif;font-size:1.45rem;display:block}
+.trust span{color:rgba(255,247,234,.72);font-size:.9rem}
+/* sections */
+section{padding:76px 0}
+.sec-head{max-width:44rem;margin-bottom:38px}
+.sec-head h2{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:900}
+.sec-head p{color:var(--ink80);font-size:1.06rem;margin:14px 0 0}
+.arc{width:54px;height:27px;border:5px solid var(--tang);border-bottom:0;border-radius:54px 54px 0 0;margin-bottom:18px}
+.problem{background:var(--paper2)}
+.problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.problem h2{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:900}
+.problem p{color:var(--ink80);font-size:1.06rem}
+.checks{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.checks li{display:flex;gap:13px;padding:17px 2px;border-bottom:1px solid var(--line);font-weight:600}
+.checks svg{color:var(--teal2);margin-top:2px}
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:0 10px 30px rgba(7,59,58,.06);display:flex;flex-direction:column}
+.svc .ic{width:34px;height:34px;color:var(--tang-d)}
+.svc h3{font-size:1.4rem;font-weight:800;margin:18px 0 10px}
+.svc p{color:var(--ink80);margin:0 0 22px;flex:1}
+.svc button{align-self:flex-start;background:none;border:0;border-bottom:3px solid var(--sun);font-weight:800;color:var(--teal);padding:8px 2px;min-height:44px}
+/* steps */
+.steps{background:var(--teal);color:#fff7ea;border-radius:36px;padding:54px;margin-bottom:8px}
+.steps h2{font-size:clamp(2rem,4.6vw,3rem);font-weight:900;margin-bottom:36px}
+.step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.step .num{width:52px;height:52px;border-radius:50%;border:2px solid var(--sun);color:var(--sun);display:grid;place-items:center;font-family:Archivo,system-ui,sans-serif;font-weight:900;font-size:1.2rem;margin-bottom:16px}
+.step h3{font-size:1.25rem;margin-bottom:8px}
+.step p{color:rgba(255,247,234,.8);margin:0}
+/* proof */
+.proof{text-align:center}
+.proof .big{font-family:Archivo,system-ui,sans-serif;font-weight:900;font-size:clamp(4.5rem,12vw,8rem);line-height:1;color:var(--teal)}
+.proof .stars{font-size:1.6rem}
+.proof p{color:var(--ink80);max-width:32rem;margin:16px auto 0;font-size:1.05rem}
+/* booking */
+.book{background:linear-gradient(180deg,var(--paper2),var(--paper))}
+.book-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.book h2{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:900}
+.book .side p{color:var(--ink80);font-size:1.05rem}
+.side-phone{font-family:Archivo,system-ui,sans-serif;font-weight:900;font-size:1.7rem;text-decoration:none;display:inline-block;margin-top:8px}
+form{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);padding:30px}
+fieldset{border:0;margin:0 0 20px;padding:0}
+legend,label{font-weight:800;display:block;margin-bottom:9px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:10px 16px;font-weight:700;min-height:44px;color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field.full{grid-column:1/-1}
+input[type=text],input[type=tel],textarea{width:100%;border:2px solid var(--line);border-radius:14px;padding:13px 15px;background:#fff;color:var(--ink);min-height:52px}
+textarea{min-height:84px;resize:vertical}
+.err{color:#b3261e;font-size:.9rem;font-weight:600;margin:6px 0 0;display:none}
+.field.invalid input{border-color:#b3261e}.field.invalid .err{display:block}
+.consent{color:var(--ink60);font-size:.87rem;margin:14px 0 0}
+form .btn{width:100%}
+.composed{display:none;margin-top:20px;background:var(--paper2);border:1px dashed var(--tang);border-radius:16px;padding:18px}
+.composed.show{display:block}
+.composed b{display:block;margin-bottom:8px}
+.composed pre{white-space:pre-wrap;font-family:inherit;margin:0 0 14px;color:var(--ink80)}
+.composed .row{display:flex;flex-wrap:wrap;gap:10px}
+.composed .btn{min-height:46px;padding:10px 18px;width:auto}
+/* faq */
+.faq-list{border-top:1px solid var(--line);max-width:52rem}
+.faq{border-bottom:1px solid var(--line)}
+.faq button{width:100%;background:none;border:0;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 4px;font-weight:800;font-size:1.05rem;color:var(--ink);min-height:56px}
+.faq button .plus{font-family:Archivo,system-ui,sans-serif;font-size:1.4rem;color:var(--tang-d);transition:transform .2s;flex:none}
+.faq.open button .plus{transform:rotate(45deg)}
+.faq .ans{display:none;padding:0 4px 22px;color:var(--ink80);max-width:44rem}
+.faq.open .ans{display:block}
+/* final + footer */
+.final{background:var(--ink);color:#fff7ea;text-align:center;border-radius:36px;padding:64px 28px;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,179,64,.5) 0 40%,transparent 65%);top:-230px;left:50%;transform:translateX(-50%)}
+.final h2{font-size:clamp(2.2rem,5.4vw,3.6rem);font-weight:900;position:relative}
+.final p{color:rgba(255,247,234,.82);position:relative;margin:16px auto 28px;max-width:30rem}
+.final .hero-ctas{justify-content:center;position:relative}
+.final .btn-ghost{border-color:#fff7ea;color:#fff7ea}
+footer{padding:52px 0 110px;color:var(--ink80)}
+.foot-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:26px;border-top:1px solid var(--line);padding-top:34px}
+footer b{color:var(--ink);font-family:Archivo,system-ui,sans-serif}
+.legal-links{display:flex;gap:8px;flex-wrap:wrap}
+.legal-links button{background:none;border:0;font-weight:700;color:var(--teal);text-decoration:underline;text-underline-offset:4px;min-height:44px;padding:8px 6px}
+.lic{font-size:.92rem;color:var(--ink60)}
+/* dock */
+.dock{display:none}
+@media(max-width:860px){
+ .hero-grid,.problem-grid,.book-grid{grid-template-columns:1fr;gap:34px}
+ .hero-grid{padding:40px 0 52px}
+ .svc-grid,.step-grid{grid-template-columns:1fr}
+ .trust-grid{grid-template-columns:1fr 1fr}
+ .trust div{padding:18px 14px}.trust div:nth-child(odd){border-left:0;padding-left:0}
+ .steps{padding:36px 24px;border-radius:28px}
+ section{padding:56px 0}
+ .head-phone{display:none}
+ .fields{grid-template-columns:1fr}
+ form{padding:24px 20px}
+ .dock{display:flex;position:fixed;right:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;background:var(--ink);border-radius:999px;padding:6px;gap:4px;box-shadow:0 16px 38px rgba(7,59,58,.4);transition:transform .25s,opacity .25s}
+ .dock a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#fff7ea;text-decoration:none}
+ .dock a.call{background:var(--tang);color:#fff}
+ .dock.hide{transform:translateY(90px);opacity:0;pointer-events:none}
+}
+@media(max-width:400px){.wrap{width:calc(100% - 32px)}h1{font-size:2.85rem}.head .btn{padding:9px 14px}}
+/* modal */
+.modal{position:fixed;inset:0;z-index:80;display:none;align-items:flex-end;justify-content:center;background:rgba(7,59,58,.55);padding:16px}
+.modal.show{display:flex}
+.modal-card{background:var(--paper);border-radius:24px;max-width:620px;width:100%;max-height:82vh;overflow:auto;padding:30px}
+.modal-card h2{font-size:1.7rem;margin-bottom:14px}
+.modal-card p{color:var(--ink80)}
+.modal-close{float:right;background:var(--paper2);border:0;width:44px;height:44px;border-radius:50%;font-size:1.15rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<div class="concept" id="conceptBar">
+  <div class="wrap">
+    <p><strong>Concept preview</strong> for United HVAC LLC. Photos and license number are placeholders to be replaced before launch.</p>
+    <button type="button" id="conceptClose" aria-label="Dismiss concept preview note">×</button>
+  </div>
+</div>
+
+<header>
+  <div class="wrap head">
+    <a class="brand" href="#top" aria-label="United HVAC LLC, Orlando Florida">
+      <span class="mark" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="10" r="4"/><path d="M12 2v2M4.9 4.9l1.4 1.4M19.1 4.9l-1.4 1.4M2 10h2M20 10h2M3 21c3-2.4 6-3.6 9-3.6S18 18.6 21 21"/></svg></span>
+      <span><b>United HVAC LLC</b><span>Orlando, Florida</span></span>
+    </a>
+    <div class="head-actions">
+      <a class="head-phone" href="tel:+14074845013">407-484-5013</a>
+      <a class="btn btn-primary" href="#book">Book service</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="name-row">
+          <span class="biz">United HVAC LLC</span>
+          <span class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 <small>· 93 Google reviews</small></span>
+        </div>
+        <h1>Orlando <span class="heat">heat,</span><br><span class="cool">handled.</span></h1>
+        <p class="lede">Air conditioning and heating service in Orlando, Florida. Tell us what your system is doing, and we will take it from there.</p>
+        <p class="hero-meta">Serving Orlando, FL · Call or text <a href="tel:+14074845013">407-484-5013</a></p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="tel:+14074845013"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call 407-484-5013</a>
+          <a class="btn btn-ghost" href="#book">Request service</a>
+          <button class="copy-num" type="button" data-copy>Copy number</button>
+        </div>
+        <p class="hero-note">Prefer texting? Use the request form below and it opens a ready-to-send text to our number.</p>
+      </div>
+      <div class="sun-card">
+        <div class="photo-ph" role="img" aria-label="Photo placeholder: United HVAC technician at work in Orlando">
+          <div><b>Photo placeholder</b><span>Real United HVAC job photo goes here before launch.</span></div>
+        </div>
+        <div class="dial">
+          <div class="dial-head"><b>Where do you keep the thermostat?</b><span class="dial-temp" id="dialTemp">74°</span></div>
+          <input type="range" id="dialRange" min="66" max="82" value="74" step="1" aria-label="Thermostat temperature in degrees">
+          <p id="dialMsg">A comfortable middle ground for most Orlando homes.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRUST -->
+  <div class="trust"><div class="wrap trust-grid">
+    <div><b>5.0 ★</b><span>Google rating</span></div>
+    <div><b>93</b><span>Google reviews</span></div>
+    <div><b>Orlando, FL</b><span>Service area</span></div>
+    <div><b>@unitedhvac26</b><span>On Instagram</span></div>
+  </div></div>
+
+  <!-- PROBLEM -->
+  <section class="problem"><div class="wrap problem-grid">
+    <div>
+      <div class="arc" aria-hidden="true"></div>
+      <h2>When the AC quits, the house tells you fast.</h2>
+      <p>In Orlando, a warm house is not a small inconvenience. If your system is blowing warm air, running without cooling, or has stopped altogether, the fastest next step is a call or a text with what you are seeing.</p>
+      <a class="btn btn-teal" href="tel:+14074845013">Call 407-484-5013</a>
+    </div>
+    <ul class="checks">
+      <li><svg class="ic" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Air blowing warm or barely moving</li>
+      <li><svg class="ic" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>System running constantly but not cooling</li>
+      <li><svg class="ic" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Water around the indoor unit</li>
+      <li><svg class="ic" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Strange noises, smells, or short cycling</li>
+      <li><svg class="ic" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>An older system you are thinking of replacing</li>
+    </ul>
+  </div></section>
+
+  <!-- SERVICES -->
+  <section id="services"><div class="wrap">
+    <div class="sec-head"><div class="arc" aria-hidden="true"></div>
+      <h2>Heating and cooling, covered.</h2>
+      <p>Pick what you need below. Your choice carries straight into the request form, so there is nothing to retype.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc">
+        <svg class="ic" viewBox="0 0 24 24"><path d="M12 3v18M5 6l14 12M19 6L5 18M12 3l-2 3M12 3l2 3M12 21l-2-3M12 21l2-3"/></svg>
+        <h3>AC repair</h3>
+        <p>Warm air, weak airflow, or a system that will not start. Describe the symptoms and we will arrange a visit to diagnose it.</p>
+        <button type="button" data-service="AC repair">Request AC repair →</button>
+      </article>
+      <article class="svc">
+        <svg class="ic" viewBox="0 0 24 24"><path d="M12 3c2 4-4 6-4 10a4.5 4.5 0 0 0 9 0c0-2-1-3.5-2-5-.3 1.2-1 2-2 2.5C13.5 8 13 5.5 12 3z"/></svg>
+        <h3>Heating service</h3>
+        <p>Florida cold snaps still find the weak spots. If the heat is not keeping up, tell us what the system is doing.</p>
+        <button type="button" data-service="Heating service">Request heating service →</button>
+      </article>
+      <article class="svc">
+        <svg class="ic" viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 1 5.6-3.6l-3 3 1.4 2.6 3.4-.6a4 4 0 0 1-5.2 3.6L8 20.2a2 2 0 0 1-2.8-2.8l8.7-8.7a4 4 0 0 1 .6-2.2z"/></svg>
+        <h3>Maintenance &amp; replacement</h3>
+        <p>Seasonal tune-ups to keep a system ready, or a conversation about replacing one that is past its best years.</p>
+        <button type="button" data-service="Maintenance / replacement">Request maintenance →</button>
+      </article>
+    </div>
+  </div></section>
+
+  <!-- STEPS -->
+  <section style="padding-top:0"><div class="wrap">
+    <div class="steps">
+      <h2>Three steps to a cooler house.</h2>
+      <div class="step-grid">
+        <div class="step"><div class="num">1</div><h3>Call or text</h3><p>Reach United HVAC at 407-484-5013, or send the request form below as a text.</p></div>
+        <div class="step"><div class="num">2</div><h3>Describe the problem</h3><p>What the system is doing, your ZIP code, and the best number to reach you.</p></div>
+        <div class="step"><div class="num">3</div><h3>We arrange the visit</h3><p>We reply to confirm the details and set up service at your Orlando home.</p></div>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- PROOF -->
+  <section class="proof" style="padding-top:20px"><div class="wrap">
+    <div class="big">5.0</div>
+    <div class="stars" aria-hidden="true">★★★★★</div>
+    <p>Rated 5.0 stars across 93 Google reviews for United HVAC LLC in Orlando, Florida.</p>
+  </div></section>
+
+  <!-- BOOKING -->
+  <section class="book" id="book"><div class="wrap book-grid">
+    <div class="side">
+      <div class="arc" aria-hidden="true"></div>
+      <h2>Request service by text.</h2>
+      <p>Choose a service, add your details, and this form prepares a text message to United HVAC. Nothing is sent until you press send in your own messaging app.</p>
+      <p>Rather talk?</p>
+      <a class="side-phone" href="tel:+14074845013">407-484-5013</a><br>
+      <button class="copy-num" type="button" data-copy>Copy number</button>
+    </div>
+    <form id="bookForm" novalidate>
+      <fieldset>
+        <legend>What do you need?</legend>
+        <div class="chips" id="chips">
+          <button type="button" class="chip" data-chip="AC repair" aria-pressed="true">AC repair</button>
+          <button type="button" class="chip" data-chip="Heating service" aria-pressed="false">Heating service</button>
+          <button type="button" class="chip" data-chip="Maintenance / replacement" aria-pressed="false">Maintenance / replacement</button>
+          <button type="button" class="chip" data-chip="Something else" aria-pressed="false">Something else</button>
+        </div>
+      </fieldset>
+      <div class="fields">
+        <div class="field" id="f-name">
+          <label for="name">Your name</label>
+          <input type="text" id="name" autocomplete="name" placeholder="Full name">
+          <p class="err">Please add your name.</p>
+        </div>
+        <div class="field" id="f-phone">
+          <label for="phone">Mobile phone</label>
+          <input type="tel" id="phone" autocomplete="tel" inputmode="tel" placeholder="(407) 555-0100">
+          <p class="err">Please add a valid 10-digit phone number.</p>
+        </div>
+        <div class="field" id="f-zip">
+          <label for="zip">ZIP code</label>
+          <input type="text" id="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="32801">
+          <p class="err">Please add your 5-digit ZIP code.</p>
+        </div>
+        <div class="field">
+          <label for="when">Preferred timing <span style="color:var(--ink60);font-weight:600">(optional)</span></label>
+          <input type="text" id="when" placeholder="e.g. Tomorrow morning">
+        </div>
+        <div class="field full">
+          <label for="notes">What is the system doing? <span style="color:var(--ink60);font-weight:600">(optional)</span></label>
+          <textarea id="notes" placeholder="Blowing warm air since yesterday, thermostat set to 74…"></textarea>
+        </div>
+      </div>
+      <button class="btn btn-primary" type="submit" style="margin-top:20px">
+        <svg class="ic" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>
+        Prepare my text to 407-484-5013
+      </button>
+      <p class="consent">By preparing this text you agree to be contacted by United HVAC LLC about your request, including by call or text. Message and data rates may apply. Your request is not sent until you press send in your messaging app.</p>
+      <div class="composed" id="composed" role="status">
+        <b>Your text is ready — not sent yet.</b>
+        <pre id="composedText"></pre>
+        <div class="row">
+          <a class="btn btn-teal" id="smsLink" href="sms:+14074845013">Open in my text app</a>
+          <button class="btn btn-ghost" type="button" id="copyMsg">Copy message</button>
+          <a class="btn btn-ghost" href="tel:+14074845013">Call instead</a>
+        </div>
+      </div>
+    </form>
+  </div></section>
+
+  <!-- FAQ -->
+  <section><div class="wrap">
+    <div class="sec-head"><div class="arc" aria-hidden="true"></div><h2>Common questions.</h2></div>
+    <div class="faq-list" id="faqList">
+      <div class="faq"><button type="button" aria-expanded="false">Where does United HVAC work?<span class="plus">+</span></button>
+        <div class="ans">United HVAC LLC serves Orlando, Florida. If you are nearby and unsure whether you are in range, call or text 407-484-5013 with your ZIP code and ask.</div></div>
+      <div class="faq"><button type="button" aria-expanded="false">How does the request form work?<span class="plus">+</span></button>
+        <div class="ans">The form prepares a text message with your service choice and details. It opens in your own messaging app addressed to 407-484-5013, and nothing is sent until you press send. You can also copy the message or just call.</div></div>
+      <div class="faq"><button type="button" aria-expanded="false">What should I include in my request?<span class="plus">+</span></button>
+        <div class="ans">Your name, mobile number, ZIP code, and a short description of what the system is doing — warm air, no airflow, unusual noise, or water near the unit all help.</div></div>
+      <div class="faq"><button type="button" aria-expanded="false">How is United HVAC rated?<span class="plus">+</span></button>
+        <div class="ans">United HVAC LLC is rated 5.0 stars across 93 Google reviews. You can also find the business on Instagram at @unitedhvac26.</div></div>
+    </div>
+  </div></section>
+
+  <!-- FINAL -->
+  <section style="padding-top:0"><div class="wrap">
+    <div class="final">
+      <h2>Hot house? Start here.</h2>
+      <p>Call or text United HVAC LLC in Orlando and tell us what your system is doing.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="tel:+14074845013">Call 407-484-5013</a>
+        <a class="btn btn-ghost" href="#book">Request service</a>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <b>United HVAC LLC</b><br>
+      Orlando, Florida<br>
+      <a href="tel:+14074845013">407-484-5013</a>
+      <button class="copy-num" type="button" data-copy>Copy number</button><br>
+      Instagram: @unitedhvac26
+    </div>
+    <div>
+      <div class="legal-links">
+        <button type="button" data-modal="privacy">Privacy Policy</button>
+        <button type="button" data-modal="terms">Terms &amp; Conditions</button>
+      </div>
+      <p class="lic">Florida HVAC license #: to be added before launch.</p>
+      <p class="lic">Concept preview. Photos are placeholders.</p>
+    </div>
+  </div>
+</div></footer>
+
+<!-- mobile dock: icon-only Call / Text / Book -->
+<nav class="dock" id="dock" aria-label="Quick contact">
+  <a class="call" href="tel:+14074845013" aria-label="Call United HVAC at 407-484-5013"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a>
+  <a href="sms:+14074845013?&body=Hi%20United%20HVAC%2C%20I%20need%20service%20in%20Orlando." aria-label="Text United HVAC"><svg class="ic" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg></a>
+  <a href="#book" aria-label="Book service"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></a>
+</nav>
+
+<!-- legal modals -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" id="modalClose" aria-label="Close">×</button>
+    <h2 id="modalTitle"></h2>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+"use strict";
+var PHONE="407-484-5013", PHONE_INTL="+14074845013";
+/* concept bar */
+var bar=document.getElementById("conceptBar");
+document.getElementById("conceptClose").addEventListener("click",function(){bar.remove();});
+/* copy number */
+document.querySelectorAll("[data-copy]").forEach(function(b){
+ b.addEventListener("click",function(){
+  var done=function(){var t=b.textContent;b.textContent="Copied ✓";setTimeout(function(){b.textContent=t;},1800);};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(PHONE).then(done).catch(done);}else{done();}
+ });
+});
+/* thermostat dial */
+var range=document.getElementById("dialRange"),temp=document.getElementById("dialTemp"),msg=document.getElementById("dialMsg");
+function dial(){
+ var v=+range.value;temp.textContent=v+"°";
+ msg.textContent=v<=70?"Cool and crisp. Your system will work hard to hold that in Orlando heat.":
+  v<=74?"A comfortable middle ground for most Orlando homes.":
+  v<=78?"Easier on the system and the power bill, still comfortable with a fan.":
+  "Warm. If the house feels hotter than the thermostat says, something may be off.";
+}
+range.addEventListener("input",dial);dial();
+/* service chips */
+var service="AC repair";
+var chips=document.querySelectorAll("#chips .chip");
+function setService(s){
+ service=s;
+ chips.forEach(function(c){c.setAttribute("aria-pressed",c.getAttribute("data-chip")===s?"true":"false");});
+}
+chips.forEach(function(c){c.addEventListener("click",function(){setService(c.getAttribute("data-chip"));});});
+document.querySelectorAll("[data-service]").forEach(function(b){
+ b.addEventListener("click",function(){
+  setService(b.getAttribute("data-service"));
+  document.getElementById("book").scrollIntoView({behavior:"smooth"});
+ });
+});
+/* booking form */
+var form=document.getElementById("bookForm");
+function field(id){return document.getElementById(id);}
+function mark(id,bad){field(id).classList.toggle("invalid",bad);return !bad;}
+form.addEventListener("submit",function(e){
+ e.preventDefault();
+ var name=field("name").value.trim();
+ var phone=field("phone").value.replace(/\D/g,"");
+ if(phone.length===11&&phone[0]==="1")phone=phone.slice(1);
+ var zip=field("zip").value.trim();
+ var ok=true;
+ ok=mark("f-name",name.length<2)&&ok;
+ ok=mark("f-phone",phone.length!==10)&&ok;
+ ok=mark("f-zip",!/^\d{5}$/.test(zip))&&ok;
+ if(!ok){
+  var first=form.querySelector(".field.invalid input");
+  if(first)first.focus();
+  document.getElementById("composed").classList.remove("show");
+  return;
+ }
+ var lines=["Hi United HVAC, this is "+name+".","I need: "+service,"ZIP: "+zip,"Best number: "+field("phone").value.trim()];
+ var when=field("when").value.trim(),notes=field("notes").value.trim();
+ if(when)lines.push("Preferred timing: "+when);
+ if(notes)lines.push("Details: "+notes);
+ var body=lines.join("\n");
+ field("composedText").textContent=body;
+ field("smsLink").href="sms:"+PHONE_INTL+"?&body="+encodeURIComponent(body);
+ var box=document.getElementById("composed");
+ box.classList.add("show");
+ box.scrollIntoView({behavior:"smooth",block:"nearest"});
+});
+["name","phone","zip"].forEach(function(id){
+ field(id).addEventListener("input",function(){field("f-"+id).classList.remove("invalid");});
+});
+document.getElementById("copyMsg").addEventListener("click",function(){
+ var b=this,t=field("composedText").textContent;
+ var done=function(){b.textContent="Copied ✓";setTimeout(function(){b.textContent="Copy message";},1800);};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done).catch(done);}else{done();}
+});
+/* FAQ */
+document.querySelectorAll(".faq > button").forEach(function(btn){
+ btn.addEventListener("click",function(){
+  var item=btn.parentElement,open=item.classList.contains("open");
+  document.querySelectorAll(".faq.open").forEach(function(f){
+   f.classList.remove("open");f.querySelector("button").setAttribute("aria-expanded","false");
+  });
+  if(!open){item.classList.add("open");btn.setAttribute("aria-expanded","true");}
+ });
+});
+/* legal modals */
+var modal=document.getElementById("modal"),mTitle=document.getElementById("modalTitle"),mBody=document.getElementById("modalBody");
+var legal={
+ privacy:{t:"Privacy Policy",b:"<p>United HVAC LLC uses the details you provide in a service request — name, phone number, ZIP code, and a description of the problem — only to respond to that request and arrange service.</p><p>This concept page does not collect or store form submissions on a server. The request form prepares a text message in your own messaging app; it is sent only when you press send.</p><p>To ask about information you have shared, call or text 407-484-5013.</p>"},
+ terms:{t:"Terms & Conditions",b:"<p>Service details, pricing, and scheduling are confirmed directly with United HVAC LLC by phone or text before work begins. Nothing on this concept page is a quote or a guarantee of availability.</p><p>By preparing a service-request text you agree to be contacted about your request, including by call or text. Message and data rates may apply.</p><p>Florida HVAC license number to be added before launch.</p>"}
+};
+function openModal(key){
+ mTitle.textContent=legal[key].t;mBody.innerHTML=legal[key].b;
+ modal.classList.add("show");document.getElementById("dock").classList.add("hide");
+ document.getElementById("modalClose").focus();
+}
+function closeModal(){modal.classList.remove("show");document.getElementById("dock").classList.remove("hide");}
+document.querySelectorAll("[data-modal]").forEach(function(b){
+ b.addEventListener("click",function(){openModal(b.getAttribute("data-modal"));});
+});
+document.getElementById("modalClose").addEventListener("click",closeModal);
+modal.addEventListener("click",function(e){if(e.target===modal)closeModal();});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeModal();});
+/* dock: hide while typing */
+var dock=document.getElementById("dock");
+form.addEventListener("focusin",function(){dock.classList.add("hide");});
+form.addEventListener("focusout",function(){setTimeout(function(){if(!modal.classList.contains("show"))dock.classList.remove("hide");},150);});
+})();
+</script>
+</body>
+</html>
